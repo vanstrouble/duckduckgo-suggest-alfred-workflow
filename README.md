@@ -13,7 +13,7 @@
 <a href='https://ko-fi.com/vanstrouble' target='_blank'><img height='36' align='right' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
 - Available on the Alfred Gallery. [Get it here](https://alfred.app/workflows/vanstrouble/duckduckgo-suggest/).
-- Download it directly [from GitHub here](https://github.com/vanstrouble/duckduckgo-suggest-alfred-workflow/releases).
+- Download it directly [from GitHub here](https://github.com/vanstrouble/duckduckgo-suggest-alfred-workflow/releases/latest).
 
 ## Usage
 
